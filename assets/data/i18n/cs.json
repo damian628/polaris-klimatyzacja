@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Polaris Klimatizace — Tepelná čerpadla",
+    "description": "Klimatizace a tepelná čerpadla. Prodej a montáž v Zgorzelec, Lubań, Bogatynia, Bolesławiec. Autorizovaný prodejce GREE a Panasonic.",
+    "ogTitle": "Polaris Klimatizace — Tepelná čerpadla",
+    "ogDescription": "Prodej a montáž klimatizací a tepelných čerpadel v okresech Zgorzelec, Lubań, Bogatynia a Bolesławiec.",
+    "ogLocale": "cs_CZ"
+  },
+  "skipLink": "Přejít na obsah",
+  "logo": {
+    "tagline": "Klimatizace & Tepelná čerpadla"
+  },
+  "nav": {
+    "main": "Hlavní menu",
+    "mobile": "Mobilní menu",
+    "start": "Start",
+    "ac": "Klimatizace",
+    "heatPump": "Tepelná čerpadla",
+    "gallery": "Realizace",
+    "contact": "Kontakt",
+    "langSwitch": "Vyberte jazyk"
+  },
+  "menuToggle": "Otevřít menu",
+  "hero": {
+    "banner": "Banner",
+    "slides": "Snímky",
+    "slideN": "Snímek {{n}}",
+    "slide1Tab": "Snímek 1",
+    "slide2Tab": "Snímek 2",
+    "slide3Tab": "Snímek 3",
+    "slide1": {
+      "badge": "Zgorzelec · Lubań · Bogatynia · Bolesławiec",
+      "title": "Klimatizace",
+      "text": "Moderní klimatizace chladí v létě a topí v zimě — pohodlí po celý rok v domě, kanceláři nebo obchodě.",
+      "btnLearn": "Zjistit více",
+      "btnQuote": "Bezplatná kalkulace",
+      "imgAlt": "Klimatizace v moderním domě"
+    },
+    "slide2": {
+      "badge": "Split · vzduch-voda",
+      "title": "Tepelná čerpadla",
+      "text": "Prodej a montáž tepelných čerpadel — ekologické vytápění a teplá voda s využitím tepla z okolí.",
+      "btnLearn": "Tepelná čerpadla",
+      "btnQuote": "Poptat nabídku",
+      "imgAlt": "Tepelné čerpadlo montované společností Polaris"
+    },
+    "slide3": {
+      "badge": "GREE · Panasonic",
+      "title": "Montáž & financování",
+      "text": "Autorizovaný prodejce GREE a Panasonic. Profesionální montáž a výhodný úvěr na investici.",
+      "btnContact": "Kontaktujte nás",
+      "btnCall": "Zavolat: 663 939 228",
+      "imgAlt": "Montáž klimatizace Polaris Zgorzelec"
+    }
+  },
+  "promo": {
+    "text": "Klimatizace a tepelná čerpadla — <strong>Zgorzelec, Lubań, Bogatynia, Bolesławiec</strong>"
+  },
+  "stats": {
+    "ariaLabel": "Statistiky",
+    "projects": "Realizací v galerii",
+    "counties": "Obsluhované okresy",
+    "brands": "Prémiové značky",
+    "cert": "Certifikát F-Gas"
+  },
+  "offer": {
+    "title": "Klimatizace & tepelná čerpadla",
+    "intro": "P.H.U. „POLARIS” je místní certifikovaná firma z oblasti obnovitelných zdrojů energie. Nabízíme výběr, dodání a montáž klimatizace nebo tepelného čerpadla v domech, bytech, kancelářích a obchodech v okresech Zgorzelec, Lubań, Bogatynia a Bolesławiec.",
+    "cardAcTitle": "Klimatizace",
+    "cardAcText": "Chlazení v létě, vytápění v zimě a čištění vzduchu od alergenů — moderní zařízení do každého interiéru.",
+    "cardHpTitle": "Tepelná čerpadla",
+    "cardHpText": "Split vzduch-voda s využitím tepla z okolí — stále oblíbenější zdroj vytápění a teplé vody.",
+    "cardInstallTitle": "Montáž & instalace",
+    "cardInstallText": "Profesionální montáž zařízení zakoupených u nás — klimatizace a tepelných čerpadel včetně počátečního nastavení."
+  },
+  "brand": {
+    "intro": "Klimatizace a tepelná čerpadla z naší nabídky jsou založena na značkových produktech předních výrobců: Panasonic, GREE, AUX, MIDEA a dalších. Jsme autorizovaným zástupcem značek Panasonic a GREE.",
+    "outro": "Disponujeme certifikáty F-Gas a autorizacemi výrobců pro montáž a servis zařízení. Nabízíme také výhodný úvěr — splátky mohou činit i jen několik desítek zlotých měsíčně.",
+    "greeAlt": "GREE — autorizovaný prodejce",
+    "panasonicAlt": "Panasonic — autorizovaný prodejce"
+  },
+  "features": {
+    "title": "Co vyniká na našich klimatizacích",
+    "left": [
+      "Široký výběr výrobců — chlazení i vytápění",
+      "Elegantní styl a velký výběr barev",
+      "Funkce WiFi a ovládání z aplikace",
+      "3D detekce osob",
+      "Neutralizace virů, bakterií a pachů",
+      "Vysoká účinnost při nízké spotřebě energie"
+    ],
+    "right": [
+      "Velmi vysoká účinnost — energetická třída A3+",
+      "Nízká spotřeba elektřiny",
+      "Nízká hlučnost",
+      "Provoz až do -28°C",
+      "Elegantní design"
+    ]
+  },
+  "acSection": {
+    "title": "Klimatizace",
+    "p1": "Moderní klimatizace chladí horký vzduch v létě a také ho v zimě vytápí. Technologický pokrok zajistil, že naše montovaná zařízení účinně čistí vzduch od alergenů.",
+    "reasonsTitle": "Důvody pro investici do klimatizace:",
+    "reasons": [
+      "<strong>Pohodlí v létě</strong> — účinné chlazení bez otevírání oken",
+      "<strong>Dodatečný zdroj tepla</strong> — vytápění před topnou sezónou",
+      "<strong>Lepší mikroklima</strong> — filtry čistící vzduch"
+    ],
+    "imgAlt": "Montáž klimatizace — realizace Polaris"
+  },
+  "heatPumpSection": {
+    "title": "Tepelná čerpadla",
+    "p1": "Nabízíme tepelná čerpadla typu split, vzduch-voda, pracující na principu využití tepla z okolí. Stále oblíbenější řešení pro vytápění místností a přípravu teplé vody.",
+    "p2": "Vysoká účinnost a výrazně nižší spotřeba energie ve srovnání s tradičními ohřívači činí tepelná čerpadla vzduch-voda stále výhodnější.",
+    "p3": "Moderní zařízení pracují i při -25°C, což zajišťuje nezávislost na povětrnostních podmínkách, jednoduchou instalaci, nízké provozní náklady a vysokou spolehlivost.",
+    "imgAlt": "Montáž tepelného čerpadla — realizace Polaris"
+  },
+  "gallery": {
+    "title": "Realizace — galerie",
+    "desc": "Montáž klimatizací a tepelných čerpadel — naše vlastní realizace. Klikněte na fotografii pro zvětšení.",
+    "ariaLabel": "Galerie realizací",
+    "loadError": "Galerii se nepodařilo načíst.",
+    "enlarge": "Zvětšit: {{alt}}",
+    "alts": [
+      "Montáž klimatizace — realizace Polaris",
+      "Instalace klimatizace — realizace Polaris",
+      "Klimatizace v domě — realizace Polaris",
+      "Montáž vnitřní jednotky — realizace Polaris",
+      "Systém klimatizace — realizace Polaris",
+      "Kancelářská klimatizace — realizace Polaris",
+      "Instalace split klimatizace — realizace Polaris",
+      "Montáž klimatizace — realizace Polaris",
+      "Klimatizace — realizace Polaris",
+      "Instalace klimatizace — realizace Polaris",
+      "Montáž klimatizace — realizace Polaris",
+      "Tepelné čerpadlo — realizace Polaris",
+      "Instalace tepelného čerpadla — realizace Polaris",
+      "Split tepelné čerpadlo — realizace Polaris",
+      "Montáž tepelného čerpadla — realizace Polaris",
+      "Tepelné čerpadlo vzduch-voda — realizace Polaris",
+      "Instalace OZE — realizace Polaris",
+      "Montáž tepelného čerpadla — realizace Polaris",
+      "Tepelné čerpadlo — realizace Polaris",
+      "Instalace klimatizace — realizace Polaris",
+      "Montáž klimatizace — realizace Polaris",
+      "Systém klimatizace — realizace Polaris",
+      "Instalace klimatizace — realizace Polaris",
+      "Montáž klimatizace — realizace Polaris",
+      "Klimatizace — realizace Polaris",
+      "Montáž klimatizace — realizace Polaris"
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Kontaktujte nás telefonicky, e-mailem nebo přes formulář — odpovíme co nejdříve.",
+    "phoneEmail": "Telefon & e-mail",
+    "company": "Firma",
+    "address": "Adresa",
+    "mapTitle": "Mapa — Polaris Klimatizace, Sulików",
+    "formTitle": "Kontaktní formulář",
+    "formIntro": "Vyplňte formulář — ozveme se ohledně kalkulace nebo montáže."
+  },
+  "form": {
+    "subject": "[Polaris] Nový dotaz ze stránky",
+    "honeypot": "Toto pole nevyplňujte",
+    "name": "Jméno a příjmení",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "topic": "Předmět dotazu",
+    "message": "Zpráva",
+    "messagePlaceholder": "Popište své potřeby — např. metráž, typ budovy, preferovaný termín montáže…",
+    "consent": "Souhlasím se zpracováním mých údajů za účelem odpovědi na dotaz. Údaje nebudou poskytnuty třetím stranám.",
+    "consentField": "Souhlas GDPR",
+    "consentValue": "Ano",
+    "submit": "Odeslat zprávu",
+    "sending": "Odesílání…",
+    "successTitle": "Děkujeme za zprávu!",
+    "successText": "Odpovíme co nejdříve — obvykle do 24 hodin.",
+    "mailtoSubject": "[Polaris Klimatizace] Dotaz ze stránky",
+    "topics": [
+      { "value": "Klimatizace", "label": "Klimatizace" },
+      { "value": "Tepelné čerpadlo", "label": "Tepelné čerpadlo" },
+      { "value": "Servis / oprava", "label": "Servis / oprava" },
+      { "value": "Financování", "label": "Financování" },
+      { "value": "Jiné", "label": "Jiné" }
+    ]
+  },
+  "footer": {
+    "desc": "Certifikovaná montáž klimatizací a tepelných čerpadel — Zgorzelec, Lubań, Bogatynia, Bolesławiec a okolí.",
+    "nav": "Navigace",
+    "contact": "Kontakt",
+    "email": "E-mail",
+    "copy": "© P.H.U. POLARIS — Klimatizace & Tepelná čerpadla · Sulików · Zgorzelec a okolí"
+  },
+  "lightbox": {
+    "dialog": "Náhled fotografie",
+    "close": "Zavřít",
+    "prev": "Předchozí fotografie",
+    "next": "Další fotografie"
+  },
+  "fab": {
+    "call": "Zavolat: 663 939 228"
+  }
+}

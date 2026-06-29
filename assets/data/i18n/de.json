@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Polaris Klimatisierung — Wärmepumpen",
+    "description": "Klimatisierung und Wärmepumpen. Verkauf und Montage in Zgorzelec, Lubań, Bogatynia, Bolesławiec. Autorisierter GREE- und Panasonic-Händler.",
+    "ogTitle": "Polaris Klimatisierung — Wärmepumpen",
+    "ogDescription": "Verkauf und Montage von Klimaanlagen und Wärmepumpen in den Landkreisen Zgorzelec, Lubań, Bogatynia und Bolesławiec.",
+    "ogLocale": "de_DE"
+  },
+  "skipLink": "Zum Inhalt springen",
+  "logo": {
+    "tagline": "Klimatisierung & Wärmepumpen"
+  },
+  "nav": {
+    "main": "Hauptmenü",
+    "mobile": "Mobiles Menü",
+    "start": "Start",
+    "ac": "Klimatisierung",
+    "heatPump": "Wärmepumpen",
+    "gallery": "Referenzen",
+    "contact": "Kontakt",
+    "langSwitch": "Sprache wählen"
+  },
+  "menuToggle": "Menü öffnen",
+  "hero": {
+    "banner": "Banner",
+    "slides": "Folien",
+    "slideN": "Folie {{n}}",
+    "slide1Tab": "Folie 1",
+    "slide2Tab": "Folie 2",
+    "slide3Tab": "Folie 3",
+    "slide1": {
+      "badge": "Zgorzelec · Lubań · Bogatynia · Bolesławiec",
+      "title": "Klimatisierung",
+      "text": "Moderne Klimaanlagen kühlen im Sommer und heizen im Winter — Komfort das ganze Jahr über in Haus, Büro oder Geschäft.",
+      "btnLearn": "Mehr erfahren",
+      "btnQuote": "Kostenloses Angebot",
+      "imgAlt": "Klimatisierung in einem modernen Haus"
+    },
+    "slide2": {
+      "badge": "Split · Luft-Wasser",
+      "title": "Wärmepumpen",
+      "text": "Verkauf und Montage von Wärmepumpen — umweltfreundliche Heizung und Warmwasser mit Wärmerückgewinnung aus der Umgebung.",
+      "btnLearn": "Wärmepumpen",
+      "btnQuote": "Angebot anfragen",
+      "imgAlt": "Von Polaris montierte Wärmepumpe"
+    },
+    "slide3": {
+      "badge": "GREE · Panasonic",
+      "title": "Montage & Finanzierung",
+      "text": "Autorisierter GREE- und Panasonic-Händler. Professionelle Montage und zinsgünstiger Kredit für Ihre Investition.",
+      "btnContact": "Kontaktieren Sie uns",
+      "btnCall": "Anrufen: 663 939 228",
+      "imgAlt": "Klimatisierungsmontage Polaris Zgorzelec"
+    }
+  },
+  "promo": {
+    "text": "Klimatisierung und Wärmepumpen — <strong>Zgorzelec, Lubań, Bogatynia, Bolesławiec</strong>"
+  },
+  "stats": {
+    "ariaLabel": "Statistiken",
+    "projects": "Referenzen in der Galerie",
+    "counties": "Betreute Landkreise",
+    "brands": "Premium-Marken",
+    "cert": "F-Gas-Zertifikat"
+  },
+  "offer": {
+    "title": "Klimatisierung & Wärmepumpen",
+    "intro": "P.H.U. „POLARIS” ist ein zertifiziertes lokales Unternehmen aus dem Bereich erneuerbarer Energien. Wir bieten Auswahl, Lieferung und Montage von Klimaanlagen oder Wärmepumpen in Häusern, Wohnungen, Büros und Geschäften in den Landkreisen Zgorzelec, Lubań, Bogatynia und Bolesławiec.",
+    "cardAcTitle": "Klimatisierung",
+    "cardAcText": "Kühlung im Sommer, Heizung im Winter und Luftreinigung von Allergenen — moderne Geräte für jeden Innenraum.",
+    "cardHpTitle": "Wärmepumpen",
+    "cardHpText": "Split Luft-Wasser mit Wärmerückgewinnung aus der Umgebung — eine immer beliebtere Wärmequelle und Warmwasserversorgung.",
+    "cardInstallTitle": "Montage & Installation",
+    "cardInstallText": "Professionelle Montage der bei uns gekauften Geräte — Klimaanlagen und Wärmepumpen mit Ersteinrichtung."
+  },
+  "brand": {
+    "intro": "Klimaanlagen und Wärmepumpen aus unserem Angebot basieren auf Markenprodukten führender Hersteller: Panasonic, GREE, AUX, MIDEA und andere. Wir sind autorisierter Vertreter von Panasonic und GREE.",
+    "outro": "Wir verfügen über F-Gas-Zertifikate und Herstellerautorisierungen für Montage und Service. Wir bieten auch zinsgünstige Kredite — Raten können nur wenige zehn Złoty monatlich betragen.",
+    "greeAlt": "GREE — autorisierter Händler",
+    "panasonicAlt": "Panasonic — autorisierter Händler"
+  },
+  "features": {
+    "title": "Was unsere Klimaanlagen auszeichnet",
+    "left": [
+      "Große Auswahl an Herstellern — Kühlung und Heizung",
+      "Eleganter Stil und große Farbauswahl",
+      "WiFi-Funktion und Steuerung per App",
+      "3D-Personenerkennung",
+      "Neutralisation von Viren, Bakterien und Gerüchen",
+      "Hohe Effizienz bei geringem Energieverbrauch"
+    ],
+    "right": [
+      "Sehr hohe Effizienz — Energieklasse A3+",
+      "Geringer Stromverbrauch",
+      "Niedriger Geräuschpegel",
+      "Betrieb bis -28°C",
+      "Elegantes Design"
+    ]
+  },
+  "acSection": {
+    "title": "Klimatisierung",
+    "p1": "Moderne Klimaanlagen kühlen heiße Luft im Sommer und heizen sie im Winter. Der technologische Fortschritt sorgt dafür, dass die von uns montierten Geräte die Luft effektiv von Allergenen reinigen.",
+    "reasonsTitle": "Gründe für eine Investition in Klimatisierung:",
+    "reasons": [
+      "<strong>Komfort im Sommer</strong> — effektive Kühlung ohne Fenster zu öffnen",
+      "<strong>Zusätzliche Wärmequelle</strong> — Heizung vor der Heizsaison",
+      "<strong>Besseres Raumklima</strong> — Luftfilter zur Reinigung"
+    ],
+    "imgAlt": "Klimatisierungsmontage — Polaris Referenz"
+  },
+  "heatPumpSection": {
+    "title": "Wärmepumpen",
+    "p1": "Wir bieten Split-Wärmepumpen Luft-Wasser an, die Wärme aus der Umgebung zurückgewinnen. Eine immer beliebtere Lösung zur Raumheizung und Warmwasserbereitung.",
+    "p2": "Hohe Effizienz und deutlich geringerer Energieverbrauch im Vergleich zu herkömmlichen Heizgeräten machen Luft-Wasser-Wärmepumpen immer wirtschaftlicher.",
+    "p3": "Moderne Geräte arbeiten bis -25°C und bieten Unabhängigkeit von Wetterbedingungen, einfache Installation, niedrige Betriebskosten und hohe Zuverlässigkeit.",
+    "imgAlt": "Wärmepumpenmontage — Polaris Referenz"
+  },
+  "gallery": {
+    "title": "Referenzen — Galerie",
+    "desc": "Montage von Klimaanlagen und Wärmepumpen — unsere eigenen Projekte. Klicken Sie auf ein Foto zum Vergrößern.",
+    "ariaLabel": "Referenzgalerie",
+    "loadError": "Galerie konnte nicht geladen werden.",
+    "enlarge": "Vergrößern: {{alt}}",
+    "alts": [
+      "Klimatisierungsmontage — Polaris Referenz",
+      "Klimaanlageninstallation — Polaris Referenz",
+      "Klimatisierung im Haus — Polaris Referenz",
+      "Montage der Inneneinheit — Polaris Referenz",
+      "Klimatisierungssystem — Polaris Referenz",
+      "Büroklimatisierung — Polaris Referenz",
+      "Split-Klimaanlage Installation — Polaris Referenz",
+      "Klimatisierungsmontage — Polaris Referenz",
+      "Klimatisierung — Polaris Referenz",
+      "Klimaanlageninstallation — Polaris Referenz",
+      "Klimatisierungsmontage — Polaris Referenz",
+      "Wärmepumpe — Polaris Referenz",
+      "Wärmepumpeninstallation — Polaris Referenz",
+      "Split-Wärmepumpe — Polaris Referenz",
+      "Wärmepumpenmontage — Polaris Referenz",
+      "Luft-Wasser-Wärmepumpe — Polaris Referenz",
+      "Erneuerbare-Energien-Installation — Polaris Referenz",
+      "Wärmepumpenmontage — Polaris Referenz",
+      "Wärmepumpe — Polaris Referenz",
+      "Klimaanlageninstallation — Polaris Referenz",
+      "Klimatisierungsmontage — Polaris Referenz",
+      "Klimatisierungssystem — Polaris Referenz",
+      "Klimaanlageninstallation — Polaris Referenz",
+      "Klimatisierungsmontage — Polaris Referenz",
+      "Klimatisierung — Polaris Referenz",
+      "Klimatisierungsmontage — Polaris Referenz"
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Kontaktieren Sie uns telefonisch, per E-Mail oder über das Formular — wir antworten so schnell wie möglich.",
+    "phoneEmail": "Telefon & E-Mail",
+    "company": "Unternehmen",
+    "address": "Adresse",
+    "mapTitle": "Karte — Polaris Klimatisierung, Sulików",
+    "formTitle": "Kontaktformular",
+    "formIntro": "Füllen Sie das Formular aus — wir melden uns bezüglich Angebot oder Montage."
+  },
+  "form": {
+    "subject": "[Polaris] Neue Anfrage von der Website",
+    "honeypot": "Dieses Feld nicht ausfüllen",
+    "name": "Name",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "topic": "Betreff",
+    "message": "Nachricht",
+    "messagePlaceholder": "Beschreiben Sie Ihre Bedürfnisse — z. B. Fläche, Gebäudetyp, gewünschter Montagetermin…",
+    "consent": "Ich stimme der Verarbeitung meiner Daten zur Beantwortung der Anfrage zu. Die Daten werden nicht an Dritte weitergegeben.",
+    "consentField": "Datenschutz-Einwilligung",
+    "consentValue": "Ja",
+    "submit": "Nachricht senden",
+    "sending": "Wird gesendet…",
+    "successTitle": "Vielen Dank für Ihre Nachricht!",
+    "successText": "Wir antworten so schnell wie möglich — in der Regel innerhalb von 24 Stunden.",
+    "mailtoSubject": "[Polaris Klimatisierung] Anfrage von der Website",
+    "topics": [
+      { "value": "Klimatisierung", "label": "Klimatisierung" },
+      { "value": "Wärmepumpe", "label": "Wärmepumpe" },
+      { "value": "Service / Reparatur", "label": "Service / Reparatur" },
+      { "value": "Finanzierung", "label": "Finanzierung" },
+      { "value": "Sonstiges", "label": "Sonstiges" }
+    ]
+  },
+  "footer": {
+    "desc": "Zertifizierte Montage von Klimaanlagen und Wärmepumpen — Zgorzelec, Lubań, Bogatynia, Bolesławiec und Umgebung.",
+    "nav": "Navigation",
+    "contact": "Kontakt",
+    "email": "E-Mail",
+    "copy": "© P.H.U. POLARIS — Klimatisierung & Wärmepumpen · Sulików · Zgorzelec und Umgebung"
+  },
+  "lightbox": {
+    "dialog": "Fotovorschau",
+    "close": "Schließen",
+    "prev": "Vorheriges Foto",
+    "next": "Nächstes Foto"
+  },
+  "fab": {
+    "call": "Anrufen: 663 939 228"
+  }
+}
